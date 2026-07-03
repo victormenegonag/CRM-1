@@ -1,0 +1,3 @@
+body{font-family:Arial,sans-serif;background:#f4f6f8;margin:0;padding:30px}
+header{margin-bottom:20px}.cards{display:flex;gap:16px}.card{background:#fff;padding:16px;border-radius:12px;flex:1;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+table{width:100%;margin-top:24px;border-collapse:collapse;background:#fff}th,td{padding:10px;border-bottom:1px solid #ddd}canvas{background:#fff;padding:20px;border-radius:12px;margin-top:20px}
